@@ -18,4 +18,4 @@ Examples:
 Library includes some classes, implementing protocol for managing 2-wheel robot.
 See under arduino2wd dir.
 
-And see our [WebRC project](https://github.com/ant2012/WebRC) using this library to drive robot from html5 control.
+And see our [WebRC project](https://github.com/ant2012/WebRC) using this library to drive robot from html5 control. [See how we drive it on YouTube ))](https://www.youtube.com/watch?v=NKCqZMWaYYM)
