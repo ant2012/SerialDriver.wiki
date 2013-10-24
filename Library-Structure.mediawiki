@@ -20,5 +20,5 @@
       |--VectorCommand.java            // Vector  style Command.java implementation
    |--log4j.properties  // Config file for standalone debugging
    |--Main.java         // Main class for standalone debugging
- |--README            // You are right here! Alloha! ))
+ |--README            // GitHub Readme file
  |--SerialDriver.iml  // IntelliJIDEA project
