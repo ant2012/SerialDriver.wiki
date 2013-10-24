@@ -1,6 +1,6 @@
 Library structure:
 
-SerialDriver
+ SerialDriver
  |--.idea             // IntelliJIDEA project files
  |--src
    |--net.ant.rc.serial  // Main package
