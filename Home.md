@@ -1,13 +1,14 @@
 Welcome to the SerialDriver wiki!
 
 [Quick Start Guide](https://github.com/ant2012/SerialDriver/wiki/Quick-Start-Guide)
+ :: [Library Structure](https://github.com/ant2012/SerialDriver/wiki/Library-Structure)
 
-[Library Structure](https://github.com/ant2012/SerialDriver/wiki/Library-Structure)
+![SerialDriver Functional Diagram](https://raw.github.com/ant2012/SerialDriver/master/SerialDriverArchitecture.png)
 
 SerialDriver is library for connecting and managing arduino based hardware through serial port.
 
 How it works:
-It has a service, waiting for your commands on Queue object.
+It has a service, waiting for your commands on Queue object. See [Library Structure](https://github.com/ant2012/SerialDriver/wiki/Library-Structure)
 
 
 How to use:
