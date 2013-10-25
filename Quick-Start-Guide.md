@@ -18,18 +18,14 @@ Software:
 
 4) Start SerialService:
 
->SerialHardwareDetector serialHardwareDetector = new SerialHardwareDetector(workPath);
->
->SerialDriver serialDriver = serialHardwareDetector.getSerialDriver();
->
->PriorityBlockingQueue<Command> commandQueue = new PriorityBlockingQueue<Command>();
->
->SerialService serialService = new SerialService(serialDriver, commandQueue);
->
->Thread serialServiceThread = new Thread(serialService);
->
->serialServiceThread.start();
-
+```java
+SerialHardwareDetector serialHardwareDetector = new SerialHardwareDetector(workPath);
+SerialDriver serialDriver = serialHardwareDetector.getSerialDriver();
+PriorityBlockingQueue<Command> commandQueue = new PriorityBlockingQueue<Command>();
+SerialService serialService = new SerialService(serialDriver, commandQueue);
+Thread serialServiceThread = new Thread(serialService);
+serialServiceThread.start();
+```
 
 5) Put "Tractor-style" or "Vector-style" commands to commandQueue object.
 
