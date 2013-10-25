@@ -26,7 +26,7 @@ Software:
 >
 >SerialService serialService = new SerialService(serialDriver, commandQueue);
 >
->Thread serialServiceThread = new Thread(this.serialService);
+>Thread serialServiceThread = new Thread(serialService);
 >
 >serialServiceThread.start();
 
