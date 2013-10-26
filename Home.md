@@ -1,5 +1,5 @@
 [Quick Start Guide](https://github.com/ant2012/SerialDriver/wiki/Quick-Start-Guide)
- :: [Library Structure](https://github.com/ant2012/SerialDriver/wiki/Library-Structure)
+ :: [Library Structure](https://github.com/ant2012/SerialDriver/wiki/Library-Structure) :: [JavaDoc](https://github.com/ant2012/SerialDriver/wiki/Javadoc)
 
 Welcome to the SerialDriver wiki!
 
