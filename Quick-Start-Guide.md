@@ -23,8 +23,6 @@ PriorityBlockingQueue<Command> commandQueue = new PriorityBlockingQueue<Command>
 SerialService serialService = new SerialService(commandQueue, workingPath);
 Thread serialServiceThread = new Thread(serialService);
 serialServiceThread.start();
-
-SerialDriver serialDriver = serialService.getSerialDriver();
 ```
 
 5) Put "Tractor-style" or "Vector-style" commands to commandQueue object.
