@@ -1,3 +1,3 @@
 Clone it from [Repository](https://github.com/ant2012/SerialDriver/tree/master/javadoc)
 
-Or use [Preview](http://htmlpreview.github.io/?https://raw.github.com/ant2012/SerialDriver/master/javadoc/overview-summary.html). But don't use Frames.
+Or use [Preview](https://htmlpreview.github.io/?https://raw.githubusercontent.com/ant2012/SerialDriver/master/javadoc/index.html).
